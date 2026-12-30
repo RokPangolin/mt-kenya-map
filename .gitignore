@@ -1,0 +1,10 @@
+osm_*.json
+*.gpkg*
+*.qgz
+relief_mt_kenya.tif
+*.aux.xml
+*-bleed.pdf
+*-layers.svg
+*-closeup.png
+mt-kenya-north.svg
+mt-kenya-title-art.svg

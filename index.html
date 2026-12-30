@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mt. Kenya and Nanyuki | Deron Bennett</title>
+<meta name="description" content="An A3 visitor map of Mt. Kenya and Nanyuki, with park gates, hiking routes, places to stop and a street map of the town.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mt. Kenya and Nanyuki">
+<meta property="og:description" content="An A3 visitor map of Mt. Kenya and Nanyuki, with park gates, hiking routes and places to stop.">
+<meta property="og:url" content="https://rokpangolin.github.io/mt-kenya-map/">
+<meta property="og:image" content="https://rokpangolin.github.io/mt-kenya-map/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  /* RokPangolin type system: Bebas Neue for titles, labels and chips; Playfair Display
+     for subheads; DM Sans for paragraphs; DM Mono for captions, controls and credits. */
+  :root {
+    --paper: #f5f2ea; --paper-deep: #ebe6da; --ink: #1b2830; --ink-soft: #4d5b63; --rule: #cfc8b8; --sea: #2c6a88;
+    --display: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+    --subhead: "Playfair Display", Georgia, "Times New Roman", serif;
+    --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--body); }
+  a { color: var(--sea); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  .wide { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  nav { padding: 22px 0; font: 13px/1.6 var(--mono); }
+  nav a { text-decoration: none; color: var(--ink-soft); }
+  nav a:hover { color: var(--ink); }
+  header.wrap { padding-top: 24px; padding-bottom: 36px; }
+  .kicker { font: 400 19px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 10px; }
+  h1 { font: 400 clamp(56px, 10vw, 96px)/.92 var(--display); letter-spacing: .01em; margin: 0 0 18px; }
+  .dek { font: italic 400 clamp(18px, 2.4vw, 21px)/1.5 var(--subhead); color: var(--ink-soft); margin: 0; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+  figcaption, .note { font: 12.5px/1.6 var(--mono); color: var(--ink-soft); }
+  figcaption { margin-top: 8px; }
+  .pair { display: grid; gap: 28px; margin-top: 48px; }
+  @media (min-width: 760px) { .pair { grid-template-columns: 1.135fr 1fr; } }
+  h2 { font: 400 36px/1 var(--display); letter-spacing: .02em; margin: 48px 0 14px; }
+  p { margin: 0 0 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+  td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td:first-child { font-weight: 600; width: 44%; }
+  ol.steps { padding-left: 20px; margin: 0 0 14px; }
+  ol.steps li { margin-bottom: 8px; }
+  .tags { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags li { font: 400 15px/1.2 var(--display); letter-spacing: .06em; padding: 4px 11px 3px; border: 1px solid var(--rule); border-radius: 99px; color: var(--ink-soft); background: #fff8; }
+  .downloads { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { text-decoration: none; font: 500 13px var(--mono); padding: 10px 16px; border-radius: 6px; border: 1px solid var(--ink); color: var(--ink); }
+  .btn.primary { background: var(--ink); color: #fff; }
+  footer.wrap { margin-top: 64px; padding-top: 26px; padding-bottom: 40px; border-top: 1px solid var(--rule); font: 12.5px/1.6 var(--mono); color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="wrap"><nav><a href="https://rokpangolin.github.io/">&larr; Deron Bennett · Maps and spatial data</a></nav></div>
+
+<header class="wrap">
+  <p class="kicker">Visitor map · Print map · Kenya</p>
+  <h1>Mt. Kenya and Nanyuki</h1>
+  <p class="dek">An A3 map for visitors: the roads in, the three main park gates, the hiking routes, and ten places to stop around the mountain.</p>
+</header>
+
+<div class="wide">
+  <figure>
+    <a href="mt-kenya-map.png"><img src="map.webp" width="2000" height="1414" alt="Map of Mt. Kenya and the towns around it. The national park and reserve are in green, main roads in dark red and rivers in blue. A side panel holds a profile of the mountain, a street map of Nanyuki and a list of ten places to stop."></a>
+    <figcaption>The A3 print map. Click for the full 300 dpi image.</figcaption>
+  </figure>
+  <div class="pair">
+    <figure>
+      <img src="summit.webp" width="1400" height="1050" loading="lazy" alt="Close-up of the national park, with the Sirimon, Naro Moru and Chogoria gates, mountain huts, dashed hiking routes and the peaks of Batian and Point Lenana.">
+      <figcaption>The gates, huts and hiking routes around the summit.</figcaption>
+    </figure>
+    <figure>
+      <img src="nanyuki.webp" width="1400" height="1192" loading="lazy" alt="Street map of Nanyuki, with the hospital, market, buses, fuel, banks, railway station and the equator marker.">
+      <figcaption>Nanyuki town, with the equator just to the south.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<main class="wrap">
+  <h2>What's on it</h2>
+  <p>Nanyuki sits almost on the equator, on the main road along the west side of Mt. Kenya. The main map covers the full circle of roads around the mountain, from Nyeri to Meru and Embu, with the park, the reserve and the wildlife conservancies to the north and west.</p>
+  <p>The side panel has a street map of Nanyuki with everyday services, and a profile of the climb and descent between Nanyuki and Chogoria, over the summit. Batian, the highest peak, is 5,199&nbsp;m.</p>
+
+  <h2>Where to stop</h2>
+  <table>
+    <tbody>
+      <tr><td>Nanyuki equator marker</td><td>Roadside sign on the A2, south of town</td></tr>
+      <tr><td>Baden-Powell's cottage</td><td>Paxtu, at the Outspan Hotel in Nyeri. His grave is in town</td></tr>
+      <tr><td>Ol Pejeta Conservancy</td><td>Rhinos, game drives and a chimpanzee sanctuary</td></tr>
+      <tr><td>Mount Kenya Wildlife Conservancy</td><td>Animal orphanage and mountain bongo</td></tr>
+      <tr><td>Sirimon Gate</td><td>Northwest way in, off the Nanyuki to Meru road</td></tr>
+      <tr><td>Naro Moru Gate</td><td>West side, 17 km from Naro Moru town</td></tr>
+      <tr><td>Chogoria Gate</td><td>East side, above Chogoria town</td></tr>
+      <tr><td>Ngare Ndare canopy walk</td><td>Walkway through the treetops, with pools below</td></tr>
+      <tr><td>Trout Tree Restaurant</td><td>Trout, served in a fig tree</td></tr>
+      <tr><td>Fairmont Mount Kenya Safari Club</td><td>Hotel on the lower slopes of the mountain</td></tr>
+    </tbody>
+  </table>
+
+  <h2>How it was made</h2>
+  <ol class="steps">
+    <li><b>Map data.</b> Roads, streets, rivers, railway, hiking routes and protected areas come from OpenStreetMap, downloaded by script.</li>
+    <li><b>Terrain.</b> The relief shading and the mountain profile are drawn from Copernicus elevation data.</li>
+    <li><b>Style.</b> Dark red roads, blue rivers and cream land, after the printed atlas. Peaks are small triangles, so the labels stay readable.</li>
+    <li><b>Layout.</b> Built in QGIS with a Python script that makes the data file, the project and every export, so an edit to the text or the data means one rerun.</li>
+  </ol>
+  <ul class="tags"><li>QGIS</li><li>Python</li><li>PyQGIS</li><li>OpenStreetMap</li><li>Copernicus DEM</li></ul>
+
+  <h2>Before you go</h2>
+  <p>This is an overview map, not a navigation map. Don't use it to find your way on the mountain. Check opening times, park fees and road conditions before you travel.</p>
+
+  <h2>Downloads</h2>
+  <div class="downloads">
+    <a class="btn primary" href="mt-kenya-map.pdf">Print map (PDF, A3)</a>
+    <a class="btn" href="mt-kenya-map.png">Full image (PNG, 300 dpi)</a>
+    <a class="btn" href="https://github.com/RokPangolin/mt-kenya-map">Code on GitHub</a>
+  </div>
+
+  <h2>Sources</h2>
+  <p class="note">Map data: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>, available under the Open Database License. Peak heights: Kenya Wildlife Service. Relief and profile: produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</main>
+
+<footer class="wrap">
+  Map by Deron Bennett · <a href="https://rokpangolin.github.io/">rokpangolin.github.io</a>
+</footer>
+</body>
+</html>
